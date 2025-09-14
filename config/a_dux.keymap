@@ -144,9 +144,9 @@
 
         MOUSE {
             bindings = <
-&trans  &msc MOVE_X(-10)  &mmv MOVE_UP    &msc MOVE_X(10)  &msc MOVE_Y(10)                     &trans  &trans     &trans     &trans  &trans
-&trans  &mmv MOVE_LEFT    &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc MOVE_Y(-10)                    &trans  &mkp LCLK  &mkp RCLK  &trans  &trans
-&trans  &trans            &trans          &trans           &trans                              &trans  &trans     &trans     &trans  &trans
+&trans  &msc MOVE_X(-10)  &mmv MOVE_UP    &msc MOVE_X(10)  &msc MOVE_Y(10)                     &trans  &msc SCRL_LEFT  &msc SCRL_UP    &msc SCRL_RIGHT  &trans
+&trans  &mmv MOVE_LEFT    &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc MOVE_Y(-10)                    &trans  &mkp LCLK       &mkp MCLK       &mkp RCLK        &trans
+&trans  &trans            &trans          &trans           &trans                              &trans  &trans          &msc SCRL_DOWN  &trans           &trans
                                                            &trans            &trans    &trans  &trans
             >;
         };
